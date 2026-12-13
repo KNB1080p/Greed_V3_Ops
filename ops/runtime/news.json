@@ -1,7 +1,7 @@
 {
   "schema": "greed_ops_news/v1",
-  "versionId": "2026-12-12T05:05:17Z",
-  "writtenUtc": "2026-12-12T05:05:17Z",
+  "versionId": "2026-12-13T05:00:47Z",
+  "writtenUtc": "2026-12-13T05:00:47Z",
   "symbol": "EURUSD",
   "windows": [
     {
@@ -13,7 +13,7 @@
       "currencies": [
         "EUR"
       ],
-      "title": "CPI Flash Estimate y/y + Core CPI Flash Estimate y/y"
+      "title": "Core CPI Flash Estimate y/y + CPI Flash Estimate y/y"
     },
     {
       "eventUtc": "2026-09-01T14:00:00Z",
@@ -68,7 +68,7 @@
       "currencies": [
         "USD"
       ],
-      "title": "Average Hourly Earnings m/m + Non-Farm Employment Change + Unemployment Rate"
+      "title": "Non-Farm Employment Change + Unemployment Rate + Average Hourly Earnings m/m"
     }
   ]
 }
